@@ -1,0 +1,13 @@
+@font-face{font-family:Kufi;src:url(../../abuabrar/fonts/noto-kufi-arabic-arabic-700-normal.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Plex;src:url(../../abuabrar/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+:root{--bg:#F4F1EC;--ink:#1F1B17;--muted:#6B635A;--acc:#1E7A4C;--card:#fff}
+*{box-sizing:border-box;margin:0}
+body{background:var(--bg);color:var(--ink);font-family:Plex,system-ui,sans-serif;line-height:1.7;-webkit-font-smoothing:antialiased}
+main{max-width:760px;margin:0 auto;padding:28px 16px 48px}
+.k{font-size:14px;color:var(--muted)}
+h1{font-family:Kufi,Plex,sans-serif;font-size:clamp(24px,6vw,36px);line-height:1.35;margin:4px 0 18px}
+img{display:block;width:100%;height:auto;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.08)}
+.note{background:var(--card);border-radius:16px;padding:18px 20px;margin-top:20px}
+.note p{margin:0 0 6px}
+a.btn{display:inline-block;margin-top:10px;background:var(--acc);color:#fff;text-decoration:none;padding:10px 18px;border-radius:12px;font-weight:600}
+footer{margin-top:28px;font-size:13px;color:var(--muted);text-align:center}
