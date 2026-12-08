@@ -159,7 +159,7 @@ dialog .x{position:fixed;top:14px;left:14px;width:46px;height:46px;border-radius
 .pay li{display:grid;place-items:center;height:64px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 12px}
 .pay li img{max-height:26px;width:auto;max-width:100%}
 .pay li.tabby{background:#3BFFC1;border-color:#3BFFC1}
-.pay li.txt{font:700 17px Kufi,sans-serif;color:var(--ink)}
+.pay li.stc img{max-height:42px;height:42px;width:42px;border-radius:9px}
 .map{border-radius:18px;overflow:hidden;aspect-ratio:4/3;background:var(--night2)}
 .map iframe{width:100%;height:100%;border:0;display:block}
 .dock{display:none}
